@@ -35,7 +35,7 @@ jobs:
     - name: Deploy to Cloud Run
       env:
         SERVICE_NAME: python-appcloudrun
-        REGION: us-central1
+        REGION: europe-west4
       run: |
         gcloud run deploy $SERVICE_NAME \
             --image=$IMAGE_NAME \
